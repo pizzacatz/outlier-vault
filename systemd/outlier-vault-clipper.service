@@ -1,0 +1,13 @@
+[Unit]
+Description=Outlier Vault Chrome Clipper Server (127.0.0.1:3847)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/outlier-vault
+ExecStart=/path/to/outlier-vault/.venv/bin/outlier-vault serve
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

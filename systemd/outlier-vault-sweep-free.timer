@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Outlier Vault Free Outlier Sweep Daily at 7:00 AM
+
+[Timer]
+OnCalendar=*-*-* 07:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=Outlier Vault Daily Free Outlier Sweep (YouTube, Reddit, Substack)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/path/to/outlier-vault
+ExecStart=/bin/bash -lc 'for p in youtube reddit substack; do "/path/to/outlier-vault/.venv/bin/outlier-vault" sweep --platform "$p"; done'

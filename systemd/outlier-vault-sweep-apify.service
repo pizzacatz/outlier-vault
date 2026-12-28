@@ -1,0 +1,8 @@
+[Unit]
+Description=Outlier Vault Weekly Apify Watchlist Sweep (LinkedIn & X)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/path/to/outlier-vault
+ExecStart=/bin/bash -lc 'for p in linkedin x; do "/path/to/outlier-vault/.venv/bin/outlier-vault" sweep --platform "$p"; done'

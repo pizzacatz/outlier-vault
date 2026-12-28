@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Outlier Vault Clipper",
+  "version": "0.1.0",
+  "description": "Save viral LinkedIn, X, YouTube, and LinkedIn Saved Posts straight into your local llm-wiki.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:3847/*", "http://localhost:3847/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Clip to Outlier Vault"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+E"
+      },
+      "description": "Open Outlier Vault Clipper"
+    }
+  }
+}
